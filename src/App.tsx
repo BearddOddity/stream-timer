@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from "react";
 import { invoke } from "@tauri-apps/api/core";
-import "./design-system/styles.css";
-import { Button, Chip } from "./design-system/components/core";
+import "../../design-system/styles.css";
+import { Button, Chip } from "../../design-system/components/core";
 
 type TimerMode = "stopwatch" | "countdown";
 
